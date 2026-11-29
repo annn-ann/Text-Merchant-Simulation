@@ -1,0 +1,206 @@
+//Items
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "rice",
+      "name": "大米",
+      "category": "food",
+      "subcategory": "grain",
+      "base_price": 8,
+      "space": 3,
+      "probability": 0.40,
+      "tags": ["none"]
+    },
+    {
+      "id": "flour",
+      "name": "面粉",
+      "category": "food",
+      "subcategory": "grain",
+      "base_price": 7,
+      "space": 3,
+      "probability": 0.38,
+      "tags": ["none"]
+    },
+    {
+      "id": "cooking_oil",
+      "name": "食用油",
+      "category": "food",
+      "subcategory": "grain",
+      "base_price": 15,
+      "space": 3,
+      "probability": 0.35,
+      "tags": ["none"]
+    },
+    {
+      "id": "bread",
+      "name": "面包",
+      "category": "food",
+      "subcategory": "bakery",
+      "base_price": 6,
+      "space": 2,
+      "probability": 0.42,
+      "tags": ["none"]
+    },
+    {
+      "id": "canned_food",
+      "name": "罐头",
+      "category": "food",
+      "subcategory": "preserved",
+      "base_price": 10,
+      "space": 2,
+      "probability": 0.35,
+      "tags": ["event_sensitive"]
+    },
+    {
+      "id": "milk",
+      "name": "牛奶",
+      "category": "food",
+      "subcategory": "dairy",
+      "base_price": 5,
+      "space": 2,
+      "probability": 0.38,
+      "tags": ["none"]
+    },
+    {
+      "id": "eggs",
+      "name": "鸡蛋",
+      "category": "food",
+      "subcategory": "dairy",
+      "base_price": 7,
+      "space": 2,
+      "probability": 0.35,
+      "tags": ["none"]
+    },
+    {
+      "id": "chair",
+      "name": "椅子",
+      "category": "furniture",
+      "subcategory": "seating",
+      "base_price": 30,
+      "space": 8,
+      "probability": 0.25,
+      "tags": ["none"]
+    },
+    {
+      "id": "table",
+      "name": "桌子",
+      "category": "furniture",
+      "subcategory": "table",
+      "base_price": 80,
+      "space": 15,
+      "probability": 0.22,
+      "tags": ["none"]
+    },
+    {
+      "id": "bed",
+      "name": "床",
+      "category": "furniture",
+      "subcategory": "bedroom",
+      "base_price": 200,
+      "space": 20,
+      "probability": 0.18,
+      "tags": ["none"]
+    },
+    {
+      "id": "refrigerator",
+      "name": "冰箱",
+      "category": "furniture",
+      "subcategory": "appliance",
+      "base_price": 500,
+      "space": 30,
+      "probability": 0.15,
+      "tags": ["event_sensitive"]
+    },
+    {
+      "id": "sofa",
+      "name": "沙发",
+      "category": "furniture",
+      "subcategory": "living_room",
+      "base_price": 300,
+      "space": 18,
+      "probability": 0.18,
+      "tags": ["none"]
+    },
+    {
+      "id": "wood",
+      "name": "木材",
+      "category": "raw_material",
+      "subcategory": "wood",
+      "base_price": 20,
+      "space": 8,
+      "probability": 0.35,
+      "tags": ["none"]
+    },
+    {
+      "id": "iron_ore",
+      "name": "铁矿石",
+      "category": "raw_material",
+      "subcategory": "metal",
+      "base_price": 30,
+      "space": 6,
+      "probability": 0.32,
+      "tags": ["none"]
+    },
+    {
+      "id": "coal",
+      "name": "煤炭",
+      "category": "raw_material",
+      "subcategory": "fuel",
+      "base_price": 15,
+      "space": 8,
+      "probability": 0.35,
+      "tags": ["none"]
+    },
+    {
+      "id": "copper",
+      "name": "铜",
+      "category": "raw_material",
+      "subcategory": "metal",
+      "base_price": 100,
+      "space": 4,
+      "probability": 0.25,
+      "tags": ["none"]
+    },
+    {
+      "id": "gold",
+      "name": "黄金",
+      "category": "raw_material",
+      "subcategory": "precious_metal",
+      "base_price": 4000,
+      "space": 1,
+      "probability": 0.10,
+      "tags": ["event_sensitive"]
+    },
+    {
+      "id": "gold_ring",
+      "name": "金戒指",
+      "category": "jewelry",
+      "subcategory": "ring",
+      "base_price": 2000,
+      "space": 1,
+      "probability": 0.10,
+      "tags": ["none"]
+    },
+    {
+      "id": "pearl_necklace",
+      "name": "珍珠项链",
+      "category": "jewelry",
+      "subcategory": "necklace",
+      "base_price": 1200,
+      "space": 1,
+      "probability": 0.12,
+      "tags": ["none"]
+    },
+    {
+      "id": "diamond_ring",
+      "name": "钻石戒指",
+      "category": "jewelry",
+      "subcategory": "ring",
+      "base_price": 6000,
+      "space": 1,
+      "probability": 0.06,
+      "tags": ["none"]
+    }
+  ]
+}
