@@ -1,0 +1,47 @@
+# Project: TradeGame
+# Makefile created by Red Panda C++ 3.5.0.3801
+
+CXX      = "g++.exe"
+CC       = "gcc.exe"
+WINDRES  = "windres.exe"
+RM       = del /q /f
+CD       = cd /d
+LIBS     = "-Wl,--stack,12582912" "-s" "-static"
+INCS     = 
+CXXINCS  = 
+CXXFLAGS = $(CXXINCS) "-fno-ms-extensions" "-O2" "-pipe" "-Werror=return-type" "-Werror=vla" "-DNDEBUG"
+CFLAGS   = $(INCS) "-fno-ms-extensions" "-O2" "-pipe" "-Werror=implicit-int" "-Werror=return-type" "-Werror=vla" "-DNDEBUG" "-finput-charset=UTF-8" "-fexec-charset=GBK"
+NASM_FLAGS   =  "-f" "elf64"
+WINDRESFLAGS = 
+RES      = TradeGame_private.res
+OBJ      = Market.o main.o DataLoader.o player.o $(RES)
+BIN      = TradeGame.exe
+LINKOBJ  = "Market.o" "main.o" "DataLoader.o" "player.o" "TradeGame_private.res"
+CLEANOBJ = "Market.o" "main.o" "DataLoader.o" "player.o" "TradeGame_private.res" "TradeGame.exe"
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	-$(RM) $(CLEANOBJ) >NUL 2>&1
+
+TradeGame.exe: $(OBJ)
+
+	$(CXX) $(LINKOBJ) -o "TradeGame.exe" $(LIBS)
+
+Market.o: Market.cpp Market.h DataLoader.h player.h json.hpp
+	$(CXX) -c "Market.cpp" -o "Market.o" $(CXXFLAGS) 
+
+main.o: main.cpp Market.h DataLoader.h player.h json.hpp
+	$(CXX) -c "main.cpp" -o "main.o" $(CXXFLAGS) 
+
+DataLoader.o: DataLoader.cpp Market.h DataLoader.h player.h json.hpp
+	$(CXX) -c "DataLoader.cpp" -o "DataLoader.o" $(CXXFLAGS) 
+
+player.o: player.cpp
+	$(CXX) -c "player.cpp" -o "player.o" $(CXXFLAGS) 
+
+TradeGame_private.res: TradeGame_private.rc 
+	$(WINDRES) -i "TradeGame_private.rc" --input-format=rc -o "TradeGame_private.res" -O coff $(WINDRESFLAGS) 
+

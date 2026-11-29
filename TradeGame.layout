@@ -1,0 +1,76 @@
+[
+    {
+        "caretX": 28,
+        "caretY": 19,
+        "filename": "C:/Users/Administrator/Desktop/项目/Projects/TradeGame/TradeGame/Market.cpp",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 9,
+        "caretY": 1,
+        "filename": "C:/Users/Administrator/Desktop/项目/Projects/TradeGame/TradeGame/Market.h",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 1,
+        "caretY": 111,
+        "filename": "C:/Users/Administrator/Desktop/项目/Projects/TradeGame/TradeGame/main.cpp",
+        "focused": false,
+        "isOpen": true,
+        "left": 0,
+        "order": 0,
+        "top": 1584
+    },
+    {
+        "caretX": 0,
+        "caretY": 17,
+        "filename": "C:/Users/Administrator/Desktop/项目/Projects/TradeGame/TradeGame/DataLoader.cpp",
+        "focused": true,
+        "isOpen": true,
+        "left": 0,
+        "order": 1,
+        "top": 256
+    },
+    {
+        "caretX": 1,
+        "caretY": 52,
+        "filename": "C:/Users/Administrator/Desktop/项目/Projects/TradeGame/TradeGame/player.cpp",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 624
+    },
+    {
+        "caretX": 0,
+        "caretY": 5,
+        "filename": "C:/Users/Administrator/Desktop/项目/Projects/TradeGame/TradeGame/DataLoader.h",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 9,
+        "caretY": 2,
+        "filename": "C:/Users/Administrator/Desktop/项目/Projects/TradeGame/TradeGame/player.h",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    },
+    {
+        "caretX": 0,
+        "caretY": 0,
+        "filename": "C:/Users/Administrator/Desktop/项目/Projects/TradeGame/TradeGame/json.hpp",
+        "focused": false,
+        "isOpen": false,
+        "left": 0,
+        "top": 0
+    }
+]
